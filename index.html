@@ -226,6 +226,11 @@ h3{letter-spacing:-.015em}
 #realisations .logos-row figcaption{color:var(--pin-2)}
 
 #realisations .cas.phare{border-color:rgba(23,105,184,.35);box-shadow:var(--ombre-fort)}
+#accueil{padding-top:0}
+.bandeau-accueil{background:linear-gradient(90deg,var(--pin),var(--pin-2));color:#fff;overflow:hidden;padding:14px 0;font-weight:700;font-size:.98rem;letter-spacing:.01em;white-space:nowrap}
+.defile{display:flex;width:max-content;animation:defile 28s linear infinite}
+.defile span{padding-right:64px}
+@keyframes defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .badge-phare{background:linear-gradient(90deg,var(--pin-2),var(--pin));color:#fff;margin-right:8px}
 @media(max-width:900px){
   h2{font-size:2rem}
@@ -318,6 +323,7 @@ img{max-width:100%}
 <main>
 <!-- ACCUEIL -->
 <div class="page" id="accueil">
+  <div class="bandeau-accueil" role="status"><div class="defile"><span>Recherche un CDI pour la rentrée 2027 dans le domaine du marketing, gestion de projet</span><span aria-hidden="true">Recherche un CDI pour la rentrée 2027 dans le domaine du marketing, gestion de projet</span></div></div>
   <div class="hero">
     <div class="container hero-grid">
       <div>
